@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça as soluções em vidros e espelhos sob medida da Mundo dos Vidros, em Samambaia Sul, DF.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Mundo dos Vidros | Vidraçaria sob medida</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="orcamento.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="header" id="inicio">
+    <div class="wrap header-row">
+      <a class="brand" href="#inicio"><span class="brand-icon" aria-hidden="true"></span><span>Mundo dos Vidros<small>Vidraçaria sob medida</small></span></a>
+      <nav aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a></nav>
+      <a class="button button-header" href="#orcamento">Pedir orçamento</a>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="wrap hero" aria-labelledby="titulo">
+      <div class="hero-copy">
+        <p class="kicker">Samambaia Sul, DF</p>
+        <h1 id="titulo">Vidros e espelhos <em>sob medida.</em></h1>
+        <p class="intro">Do box do banheiro ao fechamento da varanda, encontre a solução em vidro para o seu espaço.</p>
+        <div class="actions"><a class="button" href="#orcamento">Pedir orçamento</a><a class="button button-light" href="#projetos">Ver projetos</a></div>
+      </div>
+      <figure class="hero-photo">
+        <img src="imagens/box.webp" alt="Box de vidro transparente com ferragens escuras em banheiro de pedra clara" width="768" height="512" fetchpriority="high">
+        <figcaption>Box sob medida · Imagem ilustrativa</figcaption>
+      </figure>
+    </section>
+
+    <section class="section wrap" id="servicos" aria-labelledby="servicos-titulo">
+      <h2 id="servicos-titulo">Soluções para o seu ambiente</h2>
+      <div class="services">
+        <article><h3>Box para banheiro</h3><p>Box de vidro de acordo com o espaço e a abertura do banheiro.</p><a href="#orcamento" data-service="Box para banheiro">Orçar um box</a></article>
+        <article><h3>Espelhos</h3><p>Espelhos sob medida para banheiros, salas e outros ambientes.</p><a href="#orcamento" data-service="Espelhos">Orçar um espelho</a></article>
+        <article><h3>Varandas</h3><p>Fechamentos de vidro planejados para o espaço da varanda.</p><a href="#orcamento" data-service="Varandas">Orçar uma varanda</a></article>
+        <article><h3>Portas e janelas</h3><p>Peças de vidro dimensionadas para os vãos do seu projeto.</p><a href="#orcamento" data-service="Portas e janelas">Orçar portas ou janelas</a></article>
+      </div>
+    </section>
+
+    <section class="gallery-band" id="projetos" aria-labelledby="projetos-titulo">
+      <div class="wrap section">
+        <div class="section-heading"><div><h2 id="projetos-titulo">Ideias para o seu projeto</h2><p>Imagens ilustrativas. Veja trabalhos da loja no Instagram.</p></div><a class="button button-light" href="https://www.instagram.com/mundodosvidros1/" target="_blank" rel="noopener">Ver trabalhos no Instagram</a></div>
+        <div class="gallery">
+          <figure><img src="imagens/espelho.webp" alt="Espelho redondo acima de bancada clara e gabinete de madeira" width="768" height="512" loading="lazy"><figcaption>Espelho para lavabo</figcaption></figure>
+          <figure><img src="imagens/varanda.webp" alt="Varanda de apartamento com fechamento transparente em vidro" width="768" height="512" loading="lazy"><figcaption>Fechamento de varanda</figcaption></figure>
+          <figure><img src="imagens/portas.webp" alt="Portas de correr em vidro abertas para um jardim" width="768" height="512" loading="lazy"><figcaption>Portas de correr em vidro</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section quote" id="orcamento" aria-labelledby="orcamento-titulo">
+      <div><p class="kicker">Orçamento sob medida</p><h2 id="orcamento-titulo">Conte o que você precisa</h2><p>Escolha o serviço e informe o bairro. Se tiver as medidas e uma foto do local, você pode compartilhar com a loja pelo WhatsApp.</p></div>
+      <form id="form-orcamento">
+        <label for="servico">Serviço</label>
+        <select name="servico" id="servico">
+          <option value="">Selecione um serviço</option>
+          <option>Box para banheiro</option><option>Espelhos</option><option>Varandas</option><option>Portas e janelas</option><option>Outro projeto em vidro</option>
+        </select>
+        <div class="form-row">
+          <div><label for="bairro">Bairro</label><input id="bairro" name="bairro" maxlength="80" placeholder="Ex.: Samambaia Sul"></div>
+          <div><label for="medidas">Medidas <span>(opcional)</span></label><input id="medidas" name="medidas" maxlength="100" placeholder="Ex.: 1,20 m × 1,90 m"></div>
+        </div>
+        <label for="mensagem">Mensagem para a loja</label>
+        <textarea id="mensagem" rows="4" readonly>Olá! Vi o site da Mundo dos Vidros e gostaria de um orçamento para um projeto sob medida.</textarea>
+        <div class="actions form-actions">
+          <button type="button" class="button button-light" id="copiar">Copiar mensagem</button>
+          <a class="button" href="https://wa.me/message/IJHAD6C5IUDAE1" target="_blank" rel="noopener">Abrir WhatsApp</a>
+        </div>
+        <p id="status" role="status" aria-live="polite">Copie a mensagem e cole na conversa da loja.</p>
+      </form>
+    </section>
+  </main>
+  <footer><div class="wrap footer-row"><div><strong>Mundo dos Vidros</strong><p>Samambaia Sul, Brasília – DF</p></div><a href="https://www.instagram.com/mundodosvidros1/" target="_blank" rel="noopener">Instagram</a><span>Demonstração de site</span></div></footer>
+</body>
+</html>
